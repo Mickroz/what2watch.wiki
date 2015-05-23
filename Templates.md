@@ -13,7 +13,8 @@ this file is here to keep people from being able to view the contents of the fol
 
 ### index_body.html *required
 This is the static page for all other pages, this page can contain the following template variables:
-```{PAGE_TITLE}* = shows the current page title
+```
+{PAGE_TITLE}* = shows the current page title
 {STYLESHEET_LINK} = contains the link to style/template_name/style.css
 {TEMPLATE_PATH} = contains the path to style/template_name
 {SHOWS_ACTIVE} = contains ' class="active"' if shows page is active
@@ -42,7 +43,8 @@ You can only change the h1 part in this file, leave the rest as is.
 This is a dynamic page and holds the content for 1 movie which will be used in the movies array to fill {CONTENT} in list_content.html.
 Forms and inputs names and values should not be changed.
 This page can contain the following template variables:
-```{MOVIEID} = contains the movie imdb id
+```
+{MOVIEID} = contains the movie imdb id
 {TITLE} = contains the movie title
 {YEAR} = contains the movie year
 {MPAA} = contains the movie rating
@@ -58,7 +60,8 @@ This page can contain the following template variables:
 This is a dynamic page and holds the content for 1 show which will be used in the shows array to fill {CONTENT} in list_content.html
 Forms and inputs names and values should not be changed.
 This page can contain the following template variables:
-```{HOOK_BEFORE_CHECKIN} = contains all hooks from plugins for hook_before_checkin
+```
+{HOOK_BEFORE_CHECKIN} = contains all hooks from plugins for hook_before_checkin
 {TVDBID} = show tvdb id
 {HOOK_AFTER_CHECKIN} = contains all hooks from plugins for hook_after_checkin
 {SHOW_NAME} = show name
@@ -76,7 +79,8 @@ This page can contain the following template variables:
 This is a static page containing the log page which will be included in index_body.html
 Forms and inputs names and values should not be changed.
 This page can contain the following template variables:
-```{LEVEL} = containing the log level
+```
+{LEVEL} = containing the log level
 {CONTENT} = containing the error log```
 
 ### style.css
@@ -84,7 +88,8 @@ Contains all style rules or all included css files.
 
 ## Including your own template files
 You can include your own template files by including them in the above files, for instance you can create a index_body.html file and do this:
-```<!-- INCLUDE overall_header.html -->
+```
+<!-- INCLUDE overall_header.html -->
 {ERROR}
 {CONTENT}
 <!-- INCLUDE overall_footer.html -->```
