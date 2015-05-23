@@ -72,6 +72,13 @@ This page can contain the following template variables:
 `<a href="?mode=shows&getfanart={TVDBID}"> = needed to refresh banner`
 `<a href="?mode=shows&getbanner={TVDBID}"> = needed to get sickbeard banner`
 
+### log_body.html
+This is a static page containing the log page which will be included in index_body.html
+Forms and inputs names and values should not be changed.
+This page can contain the following template variables:
+`{LEVEL} = containing the log level`
+`{CONTENT} = containing the error log`
+
 ### style.css
 Contains all style rules or all included css files.
 
