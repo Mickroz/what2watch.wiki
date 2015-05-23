@@ -24,7 +24,8 @@ This is the static page for all other pages, this page can contain the following
 {ERROR}* = contains all errors as '<strong style="color:red">error message 1<br />error message 2</strong>
 {CONTENT}* = contains all content from other pages
 {VERSION}* = contains the version text '<p style="color: #228822; or color: #BC2A4D;"><strong>version message</strong></p>' (maybe changing to class= later)
-{L_*} = contains language string from language files```
+{L_*} = contains language string from language files
+```
 
 ### install_body.html
 This is the static page for install/config page, input naming, hidden inputs and values cannot and should not change.
@@ -54,7 +55,8 @@ This page can contain the following template variables:
 {RUNTIME} = contains the movie runtime
 {BREAK}* = contains '</div><div class="col span_1_of_2">' or ''
 <form id="postform{MOVIEID}" action="index.php?mode=movies&checkin=true" method="post"> = is needed to checkin at trakt
-<a href="?mode=movies&getfanart={MOVIEID}"> = is needed to update the banner```
+<a href="?mode=movies&getfanart={MOVIEID}"> = is needed to update the banner
+```
 
 ### list_shows_row.html
 This is a dynamic page and holds the content for 1 show which will be used in the shows array to fill {CONTENT} in list_content.html
@@ -73,7 +75,8 @@ This page can contain the following template variables:
 {BREAK}* = contains '</div><div class="col span_1_of_2">' or ''
 <form id="postform{TVDBID}" action="index.php?mode=shows&checkin=true" method="post"> = needed to checkin on trakt
 <a href="?mode=shows&getfanart={TVDBID}"> = needed to refresh banner
-<a href="?mode=shows&getbanner={TVDBID}"> = needed to get sickbeard banner```
+<a href="?mode=shows&getbanner={TVDBID}"> = needed to get sickbeard banner
+```
 
 ### log_body.html
 This is a static page containing the log page which will be included in index_body.html
@@ -81,7 +84,8 @@ Forms and inputs names and values should not be changed.
 This page can contain the following template variables:
 ```
 {LEVEL} = containing the log level
-{CONTENT} = containing the error log```
+{CONTENT} = containing the error log
+```
 
 ### style.css
 Contains all style rules or all included css files.
@@ -92,6 +96,7 @@ You can include your own template files by including them in the above files, fo
 <!-- INCLUDE overall_header.html -->
 {ERROR}
 {CONTENT}
-<!-- INCLUDE overall_footer.html -->```
+<!-- INCLUDE overall_footer.html -->
+```
 
 now, you can create a overall_header.html containing the upper layout of your template, and a overall_footer.html containing the lower layout of your template and even put {VERSION} in there.
