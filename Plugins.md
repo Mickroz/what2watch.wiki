@@ -6,25 +6,26 @@ hook_before_checkin = holds an array with buttons/links
 hook_after_checkin = holds an array with buttons/links
 
 your plugin should contain the following code:
-`<?php`
-`/**`
-`* @ignore`
-`*/`
-`if (!defined('IN_W2W'))`
-`{`
-	`exit;`
-`}`
+```php
+<?php
+/**
+* @ignore
+*/
+if (!defined('IN_W2W'))
+{
+	exit;
+}
 
-`$log->info('plugins', 'new_data loaded');`
+$log->info('plugins', 'new_data loaded');
 
-`register_filter('the_data','new_data');`
+register_filter('the_data','new_data');
  
-`function new_data($data)`
-`{`
-`// Your plugin code`
-`return $data;`
-`}`
-`?>`
+function new_data($data)
+{
+// Your plugin code
+return $data;
+}
+?>```
 if you want to put a button in for example hook_before_checkin, you have to extract the key 'hook_before_checkin' from the $data array which holds an simple array with all buttons, remember to store this as an array or otherwise you will get a bunch of errors.
 alway check if hook_before_checkin or hook_after_checkin exist in $data, they do not exist by default.
 $data is an array as follow:
